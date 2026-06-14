@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300..800&family=Georgia:ital,wght@0,400;0,700;1,400&family=Outfit:wght@100..900&family=JetBrains+Mono:wght@100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-sage: #6D8068; /* Forest Sage */
+  --color-sage-light: #BEC6B8; /* Sage Green */
+  --color-caramel: #A8784A; /* Warm Caramel */
+  --color-sand: #D6BF95; /* Soft Sand */
+  --color-ivory: #F3F1EA; /* Ivory White */
+  --color-ivory-dark: #eeebe0; /* Darker Ivory */
+  --color-wood: #5C4033; /* Dark Wood */
+  --color-jungle-dark: #0F130E; /* Dark night jungle */
+  
+  --font-serif: "Playfair Display", "Georgia", Georgia, serif;
+  --font-sans: "Inter", "Manrope", sans-serif;
+  --font-body: "Georgia", "Inter", serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-spin-slow: spin 20s linear infinite;
+  --animate-fade-in-up: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Base styling overrides */
+html {
+  scroll-behavior: smooth;
+  background-color: #F3F1EA;
+  color: #5C4033;
+}
+
+/* Custom scrollbar and aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F3F1EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #6D8068;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A8784A;
+}
+
+/* Custom Glassmorphism styles */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-panel-dark {
+  background: rgba(15, 19, 14, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* God Ray Background Glow */
+.god-ray {
+  background: linear-gradient(45deg, transparent 40%, rgba(168, 120, 74, 0.05) 50%, transparent 60%);
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  pointer-events: none;
+}
+
+/* Text glow */
+.text-glow {
+  text-shadow: 0 0 15px rgba(168, 120, 74, 0.2);
+}
+
+.glow-ambient {
+  box-shadow: 0 0 50px rgba(109, 128, 104, 0.15);
+}

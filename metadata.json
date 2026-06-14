@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Junglee Cafe Mystique",
+  "description": "Junglee Cafe Mystique - A 3D Cinematic Website showcasing botanical luxury dining in Kolkata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
